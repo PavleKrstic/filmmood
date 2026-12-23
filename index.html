@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="sr" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FilmMood</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+   
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">FilmMood</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meni">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="meni">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="#trejler-deo">Početna</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#tuzno">Tužno</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#komedija">Komedija</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#horor">Horor</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#o-sajtu">O sajtu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#footer">Kontakt</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+   
+    <section id="trejler-deo" class="container my-4">
+        <div class="p-4 rounded-3 glavna-kutija">
+            <div class="row align-items-center g-4">
+                <div class="col-md-7">
+                    <div class="ratio ratio-16x9">
+                        <iframe id="trejler-frame" src="https://www.youtube.com/embed/GWZbj5k0acQ" allowfullscreen></iframe>
+                    </div>
+                </div>
+                <div class="col-md-5" id="detalji-filma">
+                    <span class="badge bg-primary mb-2">Horor / Triler</span>
+                    <h2>Sunrise (2024)</h2>
+                    <p>Napet triler o mračnoj legendi, strahu i opasnosti koja vreba u senci.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <section id="tuzno" class="container my-5">
+        <h3 class="mb-3">Kad si tužan</h3>
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="card h-100 kartica-filma" id="film-tuzan-1">
+                    <img src="img/lovely.jfif" class="card-img-top" alt="The Pursuit of Happyness">
+                    <div class="card-body">
+                        <h5 class="card-title">The Lovely Bones</h5>
+                        <p class="card-text">Emotivna drama o borbi, upornosti i nadi.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 kartica-filma" id="film-tuzan-2">
+                    <img src="img/Remeber Me.jfif" class="card-img-top" alt="Good Will Hunting">
+                    <div class="card-body">
+                        <h5 class="card-title">Remeber Me</h5>
+                        <p class="card-text">Priča o prijateljstvu, prošlosti i pronalaženju sebe.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+ 
+    <section id="komedija" class="container my-5">
+        <h3 class="mb-3">Komedija</h3>
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="card h-100 kartica-filma" id="film-komedija-1">
+                    <img src="img/shadow.jpg" class="card-img-top" alt="Game Night">
+                    <div class="card-body">
+                        <h5 class="card-title">What We Do in the Shadows</h5>
+                        <p class="card-text">Obično veče društvenih igara brzo kreće naopako.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 kartica-filma" id="film-komedija-2">
+                    <img src="img/in-bruges.jpg.webp" class="card-img-top" alt="Superbad">
+                    <div class="card-body">
+                        <h5 class="card-title">U Brižu</h5>
+                        <p class="card-text">Opustena tinejdžerska komedija za dobar smeh.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="horor" class="container my-5">
+        <h3 class="mb-3">Horor</h3>
+        <div class="row g-3">
+            <div class="col-md-4">
+                <div class="card h-100 kartica-filma" id="film-horor-1">
+                    <img src="img/sunrise.jfif" class="card-img-top" alt="Sunrise">
+                    <div class="card-body">
+                        <h5 class="card-title">Sunrise</h5>
+                        <p class="card-text">Mračni triler pun napetosti i neizvesnosti.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 kartica-filma" id="film-horor-2">
+                    <img src="img/aquietplace.jfif" class="card-img-top" alt="A Quiet Place">
+                    <div class="card-body">
+                        <h5 class="card-title">A Quiet Place</h5>
+                        <p class="card-text">Svaki šum može biti opasan u ovoj napetoj priči.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer id="footer" class="border-top border-secondary py-4 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4" id="o-sajtu">
+                    <h5>O sajtu</h5>
+                    <p>Sajt za brze preporuke filmova prema raspoloženju, uz trejler odmah na vrhu.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Kontakt</h5>
+                    <p>Mejl: filmood@proffesional.com</p>
+                </div>
+                <div class="col-md-3">
+    <h6 class="fw-bold mb-3">Sponzori</h6>
+    <div class="d-flex align-items-center flex-wrap gap-3">
+        <a href="https://www.cineplexx.rs/" target="_blank" rel="noopener noreferrer" title="Cineplexx">
+            <img src="/img/cineplexx.png" alt="Cineplexx" class="sponzor-logo">
+        </a>
+        <a href="https://www.max.com/" target="_blank" rel="noopener noreferrer" title="HBO Max">
+            <img src="/img/images.jfif" alt="HBO Max" class="sponzor-logo">
+        </a>
+    </div>
+</div>
+            </div>
+        </div>
+    </footer> 
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
